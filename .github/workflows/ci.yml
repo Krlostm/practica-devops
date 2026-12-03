@@ -1,6 +1,5 @@
-YAML
-name: CI Pipeline
-on:
+ name: CI Pipeline
+ on:
 
  push:
  branches: [ "main" ]
